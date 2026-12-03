@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">SkillFlex</string>
+    <string name="app_tagline">Real mentors. Your language. Switch anytime.</string>
+    <string name="cd_brand_logo">SkillFlex logo</string>
+    <string name="cd_owl_mascot">SkillFlex owl mascot</string>
+    <string name="cd_language_switcher">Switch language</string>
+    <string name="cd_sign_out">Sign out</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_refresh">Refresh data</string>
+    <string name="cd_flip_camera">Switch front or back camera</string>
+    <string name="cd_record_video">Start video recording</string>
+    <string name="cd_stop_recording">Stop video recording</string>
+    <string name="cd_open_mentor_web">Open SkillFlex web mentor dashboard</string>
+</resources>

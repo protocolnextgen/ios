@@ -1,0 +1,103 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Ground perch line -->
+    <path
+        android:pathData="M24,104 L96,104"
+        android:strokeColor="#2B1642"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round" />
+
+    <!-- Left and right feet / talons -->
+    <path
+        android:fillColor="#E68A1E"
+        android:pathData="M46,96 L42,104 L54,104 L51,96 Z" />
+    <path
+        android:fillColor="#E68A1E"
+        android:pathData="M69,96 L66,104 L78,104 L74,96 Z" />
+
+    <!-- Owl body (rich warm brown) -->
+    <path
+        android:fillColor="#7C4D2B"
+        android:pathData="M60,24 C80,24 91,39 91,63 C91,85 78,98 60,98 C42,98 29,85 29,63 C29,39 40,24 60,24 Z" />
+
+    <!-- Ear tufts -->
+    <path
+        android:fillColor="#5B3419"
+        android:pathData="M34,36 L25,21 L45,28 Z" />
+    <path
+        android:fillColor="#5B3419"
+        android:pathData="M86,36 L95,21 L75,28 Z" />
+
+    <!-- Wings -->
+    <path
+        android:fillColor="#5F371C"
+        android:pathData="M30,54 C21,62 21,79 31,87 C36,81 37,66 35,54 Z" />
+    <path
+        android:fillColor="#5F371C"
+        android:pathData="M90,54 C99,62 99,79 89,87 C84,81 83,66 85,54 Z" />
+
+    <!-- Cream belly patch -->
+    <path
+        android:fillColor="#F7E3C6"
+        android:pathData="M60,57 C72,57 80,68 79,81 C78,91 70,96 60,96 C50,96 42,91 41,81 C40,68 48,57 60,57 Z" />
+
+    <!-- Subtle chest feather flecks -->
+    <path
+        android:strokeColor="#B88656"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round"
+        android:pathData="M50,70 Q53,73 56,70 M64,70 Q67,73 70,70 M57,80 Q60,83 63,80" />
+
+    <!-- Facial disc (tan/cream) -->
+    <path
+        android:fillColor="#DCAB7B"
+        android:pathData="M45,32 C54,32 60,38 60,46 C60,38 66,32 75,32 C84,32 89,41 87,51 C85,60 76,65 60,63 C44,65 35,60 33,51 C31,41 36,32 45,32 Z" />
+
+    <!-- Eye whites / golden-amber owl irises -->
+    <path
+        android:fillColor="#FFF8EB"
+        android:pathData="M46,45 m-11,0 a11,11 0 1,0 22,0 a11,11 0 1,0 -22,0" />
+    <path
+        android:fillColor="#FFF8EB"
+        android:pathData="M74,45 m-11,0 a11,11 0 1,0 22,0 a11,11 0 1,0 -22,0" />
+    <path
+        android:fillColor="#F5A623"
+        android:pathData="M46,46 m-7.5,0 a7.5,7.5 0 1,0 15,0 a7.5,7.5 0 1,0 -15,0" />
+    <path
+        android:fillColor="#F5A623"
+        android:pathData="M74,46 m-7.5,0 a7.5,7.5 0 1,0 15,0 a7.5,7.5 0 1,0 -15,0" />
+
+    <!-- Pupils + eye catchlights -->
+    <path
+        android:fillColor="#221208"
+        android:pathData="M46,46 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" />
+    <path
+        android:fillColor="#221208"
+        android:pathData="M74,46 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M43.5,43.5 m-1.6,0 a1.6,1.6 0 1,0 3.2,0 a1.6,1.6 0 1,0 -3.2,0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M71.5,43.5 m-1.6,0 a1.6,1.6 0 1,0 3.2,0 a1.6,1.6 0 1,0 -3.2,0" />
+
+    <!-- Expressive studious brow lines (matching angry-owl mascot) -->
+    <path
+        android:strokeColor="#4A2711"
+        android:strokeWidth="3.2"
+        android:strokeLineCap="round"
+        android:pathData="M35,34 L55,41" />
+    <path
+        android:strokeColor="#4A2711"
+        android:strokeWidth="3.2"
+        android:strokeLineCap="round"
+        android:pathData="M85,34 L65,41" />
+
+    <!-- Beak -->
+    <path
+        android:fillColor="#F09424"
+        android:pathData="M56,50 L64,50 L60,59 Z" />
+</vector>
